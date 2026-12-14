@@ -1,0 +1,10 @@
+{
+  "id": "ardentia-explorer",
+  "name": "Ardentia Explorador",
+  "version": "1.0.0",
+  "minAppVersion": "1.8.7",
+  "description": "Show cleaner names in the file explorer: the leading date moves to a small capsule, parts that repeat a parent folder are dropped, and index notes read as Index.",
+  "author": "Jota Furtado",
+  "authorUrl": "https://github.com/jotafurtado",
+  "isDesktopOnly": false
+}

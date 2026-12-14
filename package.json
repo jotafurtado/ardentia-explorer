@@ -1,0 +1,24 @@
+{
+  "name": "ardentia-explorer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Obsidian plugin that shows cleaner file names in the file explorer, with the date in a small capsule.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit && node esbuild.config.mjs production",
+    "dev": "node esbuild.config.mjs",
+    "install:dev": "npm run build && node scripts/install-dev.mjs",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src",
+    "test": "node --test test/*.test.ts"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "eslint": "^9.30.0",
+    "eslint-plugin-obsidianmd": "^0.5.1",
+    "obsidian": "^1.8.7",
+    "typescript": "~5.9.0",
+    "typescript-eslint": "^8.35.1"
+  }
+}

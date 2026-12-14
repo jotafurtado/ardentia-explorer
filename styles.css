@@ -1,0 +1,66 @@
+/* Ardentia Explorador
+   Nomes mais limpos no explorador de arquivos. Usa as variáveis do tema Ardentia
+   quando ele está ativo e cai nas do Obsidian em qualquer outro tema. */
+
+/* O nome original fica no lugar, escondido: o Obsidian o transforma em campo de edição ao renomear. */
+.ardentia-explorer-item > .nav-file-title-content,
+.ardentia-explorer-item > .nav-folder-title-content {
+  display: none;
+}
+
+.ardentia-explorer-item.is-being-renamed > .nav-file-title-content,
+.ardentia-explorer-item.is-being-renamed > .nav-folder-title-content {
+  display: block;
+}
+
+.ardentia-explorer-item.is-being-renamed > .ardentia-explorer-name,
+.ardentia-explorer-item.is-being-renamed > .ardentia-explorer-date {
+  display: none;
+}
+
+.ardentia-explorer-name {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+
+.ardentia-explorer-name > span:last-child {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ardentia-explorer-index-icon {
+  display: inline-flex;
+  flex: none;
+  --icon-size: 13px;
+  --icon-stroke: 2;
+  color: var(--ardentia-acento, var(--text-accent));
+}
+
+/* Cápsula da data, sempre no fim da linha, depois da etiqueta de extensão */
+.ardentia-explorer-date {
+  order: 1;
+  flex: none;
+  margin-inline-start: auto;
+  padding: 0 7px;
+  border-radius: 999px;
+  background-color: var(--ardentia-relevo, var(--background-modifier-hover));
+  color: var(--ardentia-tenue, var(--text-faint));
+  font-family: var(--font-monospace);
+  font-size: 10px;
+  font-weight: 400;
+  line-height: 17px;
+  white-space: nowrap;
+}
+
+.ardentia-explorer-item > .nav-file-tag {
+  flex: none;
+}
+
+.ardentia-explorer-item.is-active > .ardentia-explorer-date {
+  background-color: var(--ardentia-borda, var(--background-modifier-border));
+  color: inherit;
+}
